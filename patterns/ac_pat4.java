@@ -12,3 +12,9 @@ public class ac_pat4 {
         }
     }
 }
+
+//for(int i=n;i>=1;i--){
+//for(int j=1;j<=i;j++){
+//system.out.print("*");
+//}
+//system.out.println();}       
