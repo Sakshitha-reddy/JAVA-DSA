@@ -1,3 +1,4 @@
+package patterns;
 import java.util.*;
 public class ac_pat6 {
     public static void main(String[] args){
