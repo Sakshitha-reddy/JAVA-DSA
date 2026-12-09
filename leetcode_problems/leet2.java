@@ -7,3 +7,5 @@
 //         return num+2*t;
 //     }
 // }
+
+//this is the leetcode problem which i have done 
