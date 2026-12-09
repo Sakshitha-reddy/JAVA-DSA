@@ -21,3 +21,16 @@
 // Why this is correct: Any common multiple must be a multiple of n, so the candidates are n, 2n, 3n... You only need to check the first two: n works if it's even, otherwise 2n works.
 
 // Complexity: O(1) time and space, since it's a single check.
+
+//logic
+
+// Logic:
+
+// The answer must be a multiple of both 2 and n.
+
+// If n is even, it's already a multiple of 2, so the answer is n.
+// If n is odd, the smallest common multiple is n * 2.
+
+// So: if n % 2 == 0 return n, else return n * 2.
+
+// (Equivalent one-liner: n % 2 == 0 ? n : 2 * n.)
