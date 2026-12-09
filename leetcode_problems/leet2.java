@@ -30,3 +30,13 @@
 // Do one operation: x goes to 5 and num goes to 5.
 // They are equal, so x = 6 is achievable.
 // x = 7 would need a gap of 3, but one operation closes only 2, so 6 is the maximum.
+
+//logic
+
+// Logic:
+
+// Each operation changes the gap between x and num by 2: you move x by 1 and num by 1 in opposite directions (x down, num up), closing the gap by 2. To make x as large as possible, start from x = num and work backwards: each operation lets x start 2 higher than num and still meet it.
+
+// So the maximum is num + 2 * t.
+
+// Check: num = 4, t = 1 → 4 + 2 = 6 ✓
