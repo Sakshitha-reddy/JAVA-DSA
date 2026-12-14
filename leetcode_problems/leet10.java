@@ -31,3 +31,27 @@
 
 // This takes O(m × n) time and O(1) extra space.
 
+//explanation
+
+// Think of the grid as a table where each row is a person and each column is a bank.
+
+//               Bank1  Bank2
+// Customer 1      1      5     → 6
+// Customer 2      7      3     → 10
+// Customer 3      3      5     → 8
+
+// A person's wealth is all the money in their row added together. You want the biggest of those totals.
+
+// You need two variables:
+
+// sum holds the current customer's total. It resets to 0 for each new customer, otherwise one person's money gets added to the next person's.
+// max holds the highest total seen so far. It is never reset.
+// Customer	sum	Is it bigger than max?	max
+// Start			0
+// 1	1 + 5 = 6	6 > 0, yes	6
+// 2	7 + 3 = 10	10 > 6, yes	10
+// 3	3 + 5 = 8	8 > 10, no	10
+
+// The answer is 10.
+
+// You use two loops: the outer one moves from customer to customer, and the inner one moves through that customer's banks. Every value is visited once, so the time is O(m × n).
