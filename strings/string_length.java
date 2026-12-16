@@ -20,5 +20,10 @@ public class string_length {
     }else{
         System.out.println("not equal");
     }
+    //substring
+
+    String sentence="My name is tony";
+    String name=sentence.substring(11,sentence.length());
+    System.out.println(name);
     }
 }
