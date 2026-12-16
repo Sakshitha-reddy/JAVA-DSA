@@ -8,5 +8,17 @@ public class string_length {
         for(int i=0;i<lastName.length();i++){
             System.out.println(lastName.charAt(i));
         }
+        //to compare strings
+    //s1>s2: return +ve value
+    //s1==s2 return 0 value
+    //s1<s2  return -ve value
+
+    String name1="sakshi";
+    String name2="sakshi";
+    if(name1.compareTo(name2)==0){
+        System.out.println("equal");
+    }else{
+        System.out.println("not equal");
+    }
     }
 }
