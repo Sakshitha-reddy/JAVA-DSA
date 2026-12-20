@@ -14,3 +14,14 @@ class Solution {
 }
 
 //logic
+// Logic:
+
+// Let n = nums.length. Create a new array ans of size 2n.
+// Loop i from 0 to n-1:
+// Set ans[i] = nums[i]
+// Set ans[i + n] = nums[i]
+// Return ans.
+
+// Each element is written twice in a single pass: once in the first half and once in the second half, offset by n.
+
+// Complexity: Time O(n), Space O(n) for the output array.
