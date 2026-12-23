@@ -12,7 +12,8 @@ class Solution {
             result.add(c + extraCandies >= max);
         }
 
-        return result;
+        return result;//this returns the result
+        
     }
 }
 
